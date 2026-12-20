@@ -1,0 +1,9 @@
+# Données (à télécharger, voir README)
+data/*.csv
+diabetes_with_clusters.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
